@@ -1,0 +1,125 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private player profile and aggregate Prism Breaker progress owned strictly by the signed-in Google user.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID matching the document ID.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Player display name from Google Sign-In.",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "email": {
+          "type": "string",
+          "description": "Verified Google account email (strictly owner-private).",
+          "maxLength": 120
+        },
+        "photoURL": {
+          "type": "string",
+          "description": "Optional avatar URL from Google Sign-In.",
+          "maxLength": 500
+        },
+        "bestScore": {
+          "type": "integer",
+          "description": "Highest verified run score recorded for this player."
+        },
+        "highestStage": {
+          "type": "integer",
+          "description": "Highest stage reached by this player."
+        },
+        "totalBossesDefeated": {
+          "type": "integer",
+          "description": "Cumulative count of bosses defeated across synced runs."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the profile was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last profile update."
+        }
+      },
+      "required": [
+        "ownerId",
+        "displayName",
+        "email",
+        "bestScore",
+        "highestStage",
+        "totalBossesDefeated",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "PlayerScore": {
+      "title": "PlayerScore",
+      "description": "A single saved Prism Breaker run belonging to the signed-in player.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the run owner.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "initials": {
+          "type": "string",
+          "description": "1-3 uppercase alphanumeric arcade callsign.",
+          "minLength": 1,
+          "maxLength": 3,
+          "pattern": "^[A-Z0-9]{1,3}$"
+        },
+        "score": {
+          "type": "integer",
+          "description": "Final score for the run."
+        },
+        "stage": {
+          "type": "integer",
+          "description": "Stage reached during the run."
+        },
+        "maxCombo": {
+          "type": "integer",
+          "description": "Maximum combo achieved during the run."
+        },
+        "bossesDefeated": {
+          "type": "integer",
+          "description": "Number of bosses defeated during the run."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the score was recorded."
+        }
+      },
+      "required": [
+        "ownerId",
+        "initials",
+        "score",
+        "stage",
+        "maxCombo",
+        "bossesDefeated",
+        "createdAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Owner-private profile document storing Google account metadata and aggregate career stats."
+    },
+    "/users/{userId}/scores/{scoreId}": {
+      "schema": { "$ref": "#/entities/PlayerScore" },
+      "description": "Owner-private subcollection storing the player's synced arcade high-score runs."
+    }
+  }
+}
