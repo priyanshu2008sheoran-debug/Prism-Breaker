@@ -1,125 +1,82 @@
-# 🎮 PRISM BREAKER
-
-### Break the blocks. Bend the light. Beat the game.
-
-\<p align="center">   \*\*A Neon Arcade Brick-Breaker Experience\*\* \</p>
-
-\<p align="center">   🌐 \<a href="[https://prism-breaker-7603.ai.studio](https://prism-breaker-7603.ai.studio)">Play Game\</a> \&nbsp; • \&nbsp;   👨‍💻 \<a href="[https://github.com/priyanshu2008sheoran-debug](https://github.com/priyanshu2008sheoran-debug)">Developer Profile\</a> \</p>
-
+<div align="center">
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=PRISM%20BREAKER&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=A%20Neon%20Arcade%20Brick-Breaker&descSize=18&descAlignY=60" alt="Prism Breaker" width="100%"/>
+ 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&height=40&lines=Break+the+blocks.;Bend+the+light.;Beat+the+game." alt="Break the blocks. Bend the light. Beat the game."/>
+ 
+<br/><br/>
+ 
+<a href="https://prism-breaker-7603.ai.studio"><img src="https://img.shields.io/badge/%E2%96%B6%20PLAY%20NOW-Prism%20Breaker-22d3ee?style=for-the-badge" alt="Play Prism Breaker"/></a>
+<a href="https://github.com/priyanshu2008sheoran-debug"><img src="https://img.shields.io/badge/Developer-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="Developer profile"/></a>
+ 
+</div>
+ 
 ---
-
+ 
 ## 💎 About the Game
-
-Welcome to **Prism Breaker**, a neon-inspired arcade game built around the excitement of brick-breaking gameplay.
-
-Inspired by the classic arcade experience, Prism Breaker brings a futuristic visual identity to the genre, combining colourful prism-inspired visuals with an energetic gaming atmosphere.
-
-The idea is simple: create an engaging arcade experience that feels visually exciting, fun to play, and enjoyable to explore.
-
-## ✨ Game Highlights
-
-- 🎮 **Arcade Gameplay** – A brick-breaker gaming experience.
-- 💎 **Prism-Inspired Design** – A futuristic visual identity.
-- 🌈 **Neon Aesthetics** – Vibrant colours and glowing visual elements.
-- ⚡ **Interactive Experience** – Designed around engaging gameplay.
-- 🕹️ **Classic Arcade Inspiration** – A modern take on a familiar game genre.
-
-## 🚀 Play Prism Breaker
-
-Ready to enter the arcade?
-
-\<p align="center">   \<a href="[https://prism-breaker-7603.ai.studio](https://prism-breaker-7603.ai.studio)">     \<strong>▶ PLAY PRISM BREAKER\</strong>   \</a> \</p>
-
-**Live Game:** [https://prism-breaker-7603.ai.studio](https://prism-breaker-7603.ai.studio)
-
-## 📸 Game Preview
-
-Take a look at Prism Breaker in action.
-
-\<!-- Add actual game screenshots here -->
-
-\<!-- ![Game Main Screen]\(screenshots/main-menu.png)  ![Gameplay]\(screenshots/gameplay.png)  ![Game Over Screen]\(screenshots/game-over.png) -->
-
-## 🕹️ Gameplay
-
-Prism Breaker brings the classic brick-breaker concept into a futuristic arcade environment.
-
-The gameplay is designed to deliver an engaging experience through its visual style and arcade-inspired mechanics.
-
-*Add your specific controls, scoring rules, and gameplay instructions here once finalised.*
-
+ 
+**Prism Breaker** is a neon-inspired take on the classic brick-breaker. It gives a familiar arcade genre a futuristic look, with colourful prism-inspired visuals and an energetic atmosphere.
+ 
+**🌐 Play it here:** https://prism-breaker-7603.ai.studio
+ 
+## ✨ Highlights
+ 
+| | |
+| --- | --- |
+| 🎮 **Arcade gameplay** | Classic brick-breaking action |
+| 💎 **Prism-inspired design** | A futuristic visual identity |
+| 🌈 **Neon aesthetics** | Vibrant colours and glowing elements |
+| 🕹️ **Modern classic** | A fresh look for a familiar genre |
+ 
+<!-- Add screenshots to a "screenshots" folder, then remove these comment markers.
+## 📸 Preview
+ 
+![Main menu](screenshots/main-menu.png)
+![Gameplay](screenshots/gameplay.png)
+![Game over](screenshots/game-over.png)
+-->
+ 
 ## 🛠️ Development
-
-Prism Breaker was developed as a personal game development project with the help of AI-assisted development tools.
-
-The project provided an opportunity to explore:
-
-- Game interface design.
-- Interactive web experiences.
-- Visual effects and animations.
-- Game development concepts.
-- Prompt engineering and AI-assisted coding.
-- Testing, debugging, and improving gameplay.
-
-### Technologies Used
-
-Add the exact technologies used in your project:
-
-- **Frontend:** [Your framework or library]
-- **Programming Language:** [Your language]
-- **Styling:** [Your styling technology]
-- **Development Assistance:** Google AI Studio and AI tools.
-
-## 🔮 Future Improvements
-
-There are plenty of possibilities to expand Prism Breaker.
-
-Some ideas for future versions:
-
-- 🏆 High-score tracking and leaderboards.
-- ⚡ New levels and increasing difficulty.
-- 💥 Additional power-ups and special effects.
-- 🎨 More visual themes and prism effects.
-- 🔊 Sound effects and background music.
-- 📱 Improved mobile gameplay experience.
-- 🥇 Achievements and player progression.
-
-*These are potential future improvements, not necessarily existing features.*
-
-## 💬 Suggestions & Feedback
-
-I'd love to hear what you think about Prism Breaker!
-
-Whether you've played the game or are interested in arcade games, your feedback can help improve the experience.
-
-You can share:
-
-- 💡 **Ideas:** What features should be added?
-- 🐛 **Bug Reports:** Did you encounter any issues?
-- 🎮 **Gameplay Feedback:** How can the gameplay be improved?
-- 🎨 **Design Suggestions:** What would make the visual experience better?
-- 🚀 **New Ideas:** What would you like to see in future versions?
-
-Feel free to share suggestions or report issues through the repository's GitHub Issues section.
-
+ 
+Prism Breaker is a personal game project built with the help of **Google AI Studio** and other AI tools. It was a chance to explore:
+ 
+- Game interface design and interactive web experiences
+- Visual effects and animations
+- Game development concepts
+- Prompt engineering and AI-assisted coding
+- Testing, debugging and improving gameplay
+ 
+## 🔮 Roadmap
+ 
+Ideas for future versions:
+ 
+- [ ] High scores and leaderboards
+- [ ] New levels with increasing difficulty
+- [ ] More power-ups and special effects
+- [ ] Extra visual themes
+- [ ] Sound effects and background music
+- [ ] Better mobile gameplay
+- [ ] Achievements and player progression
+ 
+## 💬 Feedback
+ 
+Ideas, bug reports, gameplay notes and design suggestions are all welcome. Please share them through this repository's **Issues** tab.
+ 
 ## 👨‍💻 Developer
-
-**Priyanshu Sheoran**
-
-B.Tech Computer Science Engineering Student
-
-- GitHub: [@priyanshu2008sheoran-debug](https://github.com/priyanshu2008sheoran-debug)
-
+ 
+**Priyanshu Sheoran**<br/>
+B.Tech Computer Science Engineering Student<br/>
+GitHub: [@priyanshu2008sheoran-debug](https://github.com/priyanshu2008sheoran-debug)
+ 
 ---
-
-\<p align="center">
-&#x20; \*\*💎 PRISM BREAKER\*\*
-\</p>
-
-\<p align="center">
-&#x20; \*Break the blocks. Bend the light. Beat the game.\*
-\</p>
-
-\<p align="center">
-&#x20; ⭐ If you enjoy the project, consider giving the repository a star!
-\</p>
+ 
+<div align="center">
+ 
+**💎 PRISM BREAKER**
+ 
+*Break the blocks. Bend the light. Beat the game.*
+ 
+⭐ If you enjoy the game, consider giving the repository a star!
+ 
+</div>
+ 
